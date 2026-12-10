@@ -43,6 +43,45 @@
 		(45 "User.4" user)
 	)
 	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 1.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
@@ -59,6 +98,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -7687,6 +7727,94 @@
 		(layer "Edge.Cuts")
 		(uuid "7a19804a-8817-4ef4-bbf3-444c35a33a61")
 	)
+	(gr_text "Grids used: 0.5 mm and 0.25 mm.\n\nFab constrains (ERNESTO MAYER S.A.):\n- Min clearance: 0.15 mm\n- Min track width: 0.15 mm\n- Min drill size: 0.25 mm\n- Copper to edge clearance: 0.5 mm "
+		(at 136.7 70.8 0)
+		(layer "Cmts.User")
+		(uuid "2c36daef-7d97-49f7-94c8-3289bc259d4a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Cmts.User")
+		(uuid "58bbcb5f-fb5b-4c0e-b5a1-6a44f61f16e1")
+		(pts
+			(xy 95 61) (xy 95 101)
+		)
+		(height -16.9)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "40"
+			(at 76.95 81 90)
+			(layer "Cmts.User")
+			(uuid "58bbcb5f-fb5b-4c0e-b5a1-6a44f61f16e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Cmts.User")
+		(uuid "db923a4e-9ab0-4341-8296-62c97d54047e")
+		(pts
+			(xy 130 66) (xy 90 66)
+		)
+		(height -13.3)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "40"
+			(at 110 51.55 0)
+			(layer "Cmts.User")
+			(uuid "db923a4e-9ab0-4341-8296-62c97d54047e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
 	(segment
 		(start 112.5 76.75)
 		(end 112.5 76.25)
@@ -7969,14 +8097,6 @@
 		(layer "B.Cu")
 		(net "/SCL")
 		(uuid "057a2c2c-2745-4028-bc1c-1c7fd3bf5c9d")
-	)
-	(segment
-		(start 121.3 88.3)
-		(end 121.3 87.8)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/SCL")
-		(uuid "1b61a383-7603-4cfa-b88b-66091eeeeba9")
 	)
 	(segment
 		(start 120.9 78.2)
