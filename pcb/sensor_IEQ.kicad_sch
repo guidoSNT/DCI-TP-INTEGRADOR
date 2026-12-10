@@ -5249,7 +5249,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "1649-SGP41-D-R4TR-ND"
 			(at 52.07 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -7284,7 +7284,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "MCP1700T3302EMBTR-ND"
 			(at 44.45 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8142,7 +8142,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "1649-SHT30-DIS-B2.5KSTR-ND "
 			(at 106.68 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8334,7 +8334,7 @@
 				)
 			)
 		)
-		(property "Part number" ""
+		(property "Part number" "  828-1064-2-ND"
 			(at 109.22 43.18 0)
 			(hide yes)
 			(show_name no)
