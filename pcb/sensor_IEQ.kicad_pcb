@@ -98,7 +98,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -7740,10 +7739,62 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "11/12/2026"
+		(at 99 74.5 0)
+		(layer "F.SilkS")
+		(uuid "58a627d2-3e18-43da-a251-2940d11b1a9b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+	)
+	(gr_text "V1.0"
+		(at 119.1 63.1 0)
+		(layer "F.SilkS")
+		(uuid "c10236f6-c6f9-4bd3-af2c-fec55f08be61")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+	)
 	(gr_text "Desing by\nGuido P."
-		(at 128.4 91.3 0)
+		(at 128.3 89.5 0)
 		(layer "F.SilkS")
 		(uuid "840c03c8-934c-406e-aae0-8d5943ba17a5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+	)
+	(gr_text "IEQ sensor"
+		(at 128.7 91.1 0)
+		(layer "F.SilkS")
+		(uuid "71003e56-8ab5-43af-b568-8322e775ab10")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+	)
+	(gr_text "Industria argentina"
+		(at 128.8 75 0)
+		(layer "F.SilkS")
+		(uuid "139c14b2-2430-426f-b900-d0facb40b0e5")
 		(effects
 			(font
 				(size 0.8 0.8)
